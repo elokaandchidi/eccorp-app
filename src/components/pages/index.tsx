@@ -11,7 +11,6 @@ import Navbar from "../reuseables/navbar";
 
 import bgImg from '../../assets/images/bg_img_home2.svg';
 import ImageEamon from '../../assets/images/eamon.jpg';
-import ImageChidi from '../../assets/images/chidi.png';
 import ImageEddy from '../../assets/images/eddy.jpg';
 import { FaAsterisk } from "react-icons/fa6";
 import Disclaimer from "../reuseables/disclaimer";
@@ -128,10 +127,6 @@ const Home = () => {
                 <div className='flex flex-row gap-3 items-center'>
                   <img src={ImageEddy} alt='logo' className='w-20 h-20 object-cover rounded-full grayscale' />
                   <div className='text-white lg:text-[1.5rem] text-[1.2rem] leading-tight tracking-wide'>Eddy Jawed, <br/> Chief Executive Officer</div>
-                </div>
-                <div className='flex flex-row gap-3 items-center'>
-                  <img src={ImageChidi} alt='logo' className='w-20 h-20 object-cover rounded-full grayscale' />
-                  <div className='text-white lg:text-[1.5rem] text-[1.2rem] leading-tight tracking-wide'>Chidi Nlewedim, <br/> Founder/Chief Data Officer</div>
                 </div>
                 <div className='flex flex-row gap-3 items-center'>
                   <img src={ImageEamon} alt='logo' className='w-20 h-20 object-cover rounded-full grayscale' />

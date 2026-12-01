@@ -22,7 +22,7 @@ export const professionalDetailQuery = (professionalId: string) => {
 };
 
 export const professionalListQuery = (type: string) => {  
-  const query = `*[_type == "professional" && typeOf == '${type}' ]{
+  const query = `*[_type == "professional" && typeOf == '${type}' && !(name match "Chidi*") ]{
     _id,
     name,
     title,
