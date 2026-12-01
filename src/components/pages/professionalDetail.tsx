@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { NavLink, useLocation, useParams } from "react-router-dom";
+import { NavLink, useLocation } from "react-router-dom";
 import BlockContent from '@sanity/block-content-to-react';
 import { FaMinus, FaPlus } from "react-icons/fa6";
 

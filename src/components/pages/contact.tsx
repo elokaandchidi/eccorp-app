@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { FaAsterisk } from "react-icons/fa6";
-import { AiOutlineMail } from "react-icons/ai";
 
 import Navbar from "../reuseables/navbar";
 import Footer from "../reuseables/footer";
